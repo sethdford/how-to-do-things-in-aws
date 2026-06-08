@@ -13,20 +13,20 @@
     "author": "",
     "license": "APACHE",
     "dependencies": {
-        "aws-sdk": "^2.6.7",
-        "js-yaml": "^3.7.0",
+        "aws-sdk": "^2.1693.0",
+        "js-yaml": "^3.14.2",
         "code": "^5.2.0",
-        "isomorphic-fetch": "^2.2.1",
-        "lab": "^15.4.1",
-        "moment": "^2.22.1"
+        "isomorphic-fetch": "^3.0.0",
+        "lab": "^18.0.2",
+        "moment": "^2.30.1"
     },
     "devDependencies": {
         "code": "^5.2.0",
-        "isomorphic-fetch": "^2.2.1",
-        "lab": "^15.4.1",
-        "moment": "^2.22.1",
+        "isomorphic-fetch": "^3.0.0",
+        "lab": "^18.0.2",
+        "moment": "^2.30.1",
         "npm-run-all": "^4.1.2",
-        "s3rver": "^2.2.3",
-        "serverless-offline": "^3.20.2"
+        "s3rver": "^3.7.1",
+        "serverless-offline": "^8.1.0"
     }
 }
